@@ -186,6 +186,32 @@
       .footer-brand img{width:32px;height:32px;border-radius:8px;border:1px solid var(--line)}
       .footer-brand h4{margin:0}
 
+      /* ---------- Strumenti ---------- */
+      .tool-featured{
+        display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center;
+        border:2px solid var(--green);border-radius:18px;background:var(--bg-card);padding:30px;margin-bottom:18px;
+      }
+      @media (max-width:860px){.tool-featured{grid-template-columns:1fr}}
+      .tool-badge{
+        display:inline-block;background:var(--green);color:#fff;font-size:.78rem;font-weight:700;
+        padding:3px 12px;border-radius:99px;letter-spacing:.02em;margin-bottom:12px;
+      }
+      .tool-badge.free{background:var(--green-soft);color:var(--green-ink);border:1px solid var(--green)}
+      .tool-featured p{color:var(--ink-2);margin:0 0 14px}
+      .tool-featured ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:9px;font-size:.95rem;color:var(--ink-2)}
+      .tool-featured ul li{display:flex;gap:9px;align-items:flex-start}
+      .tool-featured ul svg{width:17px;height:17px;color:var(--green);flex:none;margin-top:4px}
+      .tool-note{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);padding:18px 20px;font-size:.93rem;color:var(--ink-2)}
+      .tool-note strong{color:var(--ink)}
+      .tool-actions{display:flex;flex-wrap:wrap;gap:12px}
+      .tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+      @media (max-width:900px){.tools-grid{grid-template-columns:repeat(2,1fr)}}
+      @media (max-width:560px){.tools-grid{grid-template-columns:1fr}}
+      .tool-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);padding:20px;display:flex;flex-direction:column}
+      .tool-card p{margin:0 0 16px;color:var(--ink-2);font-size:.94rem;flex:1}
+      .tool-card a{font-weight:650;text-decoration:none}
+      .tool-card a:hover{text-decoration:underline}
+
       /* ---------- Pricing ---------- */
       .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
       @media (max-width:900px){.prices{grid-template-columns:1fr;max-width:520px}}
@@ -290,6 +316,7 @@
         </button>
         <nav class="main" id="mainNav" aria-label="Navigazione principale">
           <a href="#prezzi" data-goto="prezzi">Prezzi</a>
+          <a href="#strumenti" data-goto="strumenti">Strumenti</a>
           <a href="#scarica" data-goto="scarica">Scarica</a>
           <a href="#/supporto" data-nav="supporto">Supporto</a>
           <a href="#/termini" data-nav="termini">Termini</a>
@@ -480,7 +507,82 @@
           </div>
         </section>
 
-        <section>
+        <section id="strumenti">
+          <div class="wrap">
+            <div class="section-head">
+              <h2>Gli altri strumenti VM Technology</h2>
+              <p>ClearCheck è il prodotto principale. Accanto a lui c'è una famiglia di strumenti mirati, nati per lavori specifici: la Migration Suite in evidenza, e tutti gli altri <strong>gratuiti e open source</strong>, scaricabili da GitHub.</p>
+            </div>
+
+            <div class="tool-featured">
+              <div>
+                <span class="tool-badge">In evidenza · v3.1.1</span>
+                <h3 style="font-size:1.45rem;margin-bottom:8px">VM Migration Suite</h3>
+                <p>Passare a un PC nuovo senza ricominciare da zero: la suite raccoglie profili utente, documenti e impostazioni dal vecchio computer e li porta sul nuovo, con verifiche a ogni passaggio.</p>
+                <ul>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Backup ripristinabile creato prima di ogni importazione: se qualcosa non convince, si torna indietro</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Trasferimento diretto tra i due PC in rete locale, oppure tramite disco esterno</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Versione unica e allineata tra codice e download: quello che scarichi è quello che leggi nel codice</li>
+                </ul>
+                <div class="tool-actions">
+                  <a class="btn btn-primary" href="https://github.com/Mivenner/vm-migration-suite/releases">Scarica Migration Suite</a>
+                  <a class="btn btn-ghost" href="https://github.com/Mivenner/vm-migration-suite">Il progetto su GitHub</a>
+                </div>
+              </div>
+              <div class="tool-note">
+                <strong>Trasparenza sul trasferimento LAN.</strong> Il trasferimento diretto in rete locale non è cifrato: usalo su reti fidate, come quella di casa o dell'ufficio. Per reti non fidate, la suite supporta il passaggio tramite disco esterno.
+              </div>
+            </div>
+
+            <div class="tools-grid">
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito</span>
+                <h3>VM Health Check</h3>
+                <p>Controllo rapido dello stato di salute di un PC Windows: disco, sicurezza e aggiornamenti, con un semaforo chiaro. Il compagno gratuito di ClearCheck.</p>
+                <a href="https://github.com/Mivenner/vm-health-check">Vai al progetto su GitHub →</a>
+              </div>
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito</span>
+                <h3>VM Network Check</h3>
+                <p>Diagnosi della rete locale e della connessione: adattatori, gateway, DNS e raggiungibilità, raccolti in un rapporto leggibile.</p>
+                <a href="https://github.com/Mivenner/vm-network-check">Vai al progetto su GitHub →</a>
+              </div>
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito</span>
+                <h3>VM Printer Manager</h3>
+                <p>Gestione delle stampanti Windows: esporta, importa e ripristina le configurazioni, con validazione dei pacchetti prima dell'uso.</p>
+                <a href="https://github.com/Mivenner/vm-printer-manager">Vai al progetto su GitHub →</a>
+              </div>
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito</span>
+                <h3>VM Setup Suite</h3>
+                <p>Configurazione iniziale di un PC nuovo: impostazioni, programmi e profili applicati in modo guidato e ripetibile.</p>
+                <a href="https://github.com/Mivenner/vm-setup-suite">Vai al progetto su GitHub →</a>
+              </div>
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito</span>
+                <h3>VM Linux Health Check</h3>
+                <p>Controlli di salute per sistemi Linux: servizi, dischi, aggiornamenti e configurazione di rete in un unico rapporto.</p>
+                <a href="https://github.com/Mivenner/vm-linux-health-check">Vai al progetto su GitHub →</a>
+              </div>
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito</span>
+                <h3>VM Server Setup</h3>
+                <p>Prima configurazione di un server: firewall con policy «nega in ingresso» impostata davvero, backup dei file toccati e accesso SSH protetto da chiave.</p>
+                <a href="https://github.com/Mivenner/vm-server-setup">Vai al progetto su GitHub →</a>
+              </div>
+              <div class="tool-card">
+                <span class="tool-badge free">Gratuito · Anteprima</span>
+                <h3>VM Proxmox Toolkit</h3>
+                <p>Strumenti di supporto per nodi Proxmox VE. È un'anteprima dichiarata: provalo liberamente, la prova su nodo reale è il passo successivo.</p>
+                <a href="https://github.com/Mivenner/vm-proxmox-toolkit">Vai al progetto su GitHub →</a>
+              </div>
+            </div>
+            <p class="price-note">Tutti gli strumenti qui sopra sono <strong>gratuiti</strong>: li scarichi da GitHub senza account e senza licenza a pagamento. Il codice è pubblicato nei rispettivi repository, così puoi verificare cosa fa ciascuno prima di usarlo.</p>
+          </div>
+        </section>
+
+        <section class="soft">
           <div class="wrap">
             <div class="section-head">
               <h2>Come ricevi la licenza</h2>
@@ -572,9 +674,8 @@
           <p class="updated">Ultimo aggiornamento: 8 dicembre 2026</p>
 
           <div class="seller-box">
-            <p><strong>Venditore:</strong> <span class="ph">[NOME LEGALE]</span><br />
+            <p><strong>Venditore:</strong> VM-Technology<br />
             <strong>Sede:</strong> <span class="ph">[INDIRIZZO]</span><br />
-            <strong>Partita IVA:</strong> <span class="ph">[PARTITA IVA]</span><br />
             <strong>Contatti:</strong> <span class="ph">[EMAIL SUPPORTO]</span> · <span class="ph">[TELEFONO]</span></p>
           </div>
 
@@ -639,7 +740,7 @@
           <p class="updated">Ultimo aggiornamento: 8 dicembre 2026</p>
 
           <div class="seller-box">
-            <p><strong>Titolare del trattamento:</strong> <span class="ph">[NOME LEGALE]</span><br />
+            <p><strong>Titolare del trattamento:</strong> VM-Technology<br />
             <strong>Sede:</strong> <span class="ph">[INDIRIZZO]</span><br />
             <strong>Contatto privacy:</strong> <span class="ph">[EMAIL SUPPORTO]</span></p>
           </div>
@@ -707,7 +808,7 @@
           <p>Puoi disdire l'abbonamento Tecnico <strong>in qualsiasi momento</strong>, tramite i riferimenti nelle email di Paddle oppure scrivendo a <span class="ph">[EMAIL SUPPORTO]</span>. La disdetta ha effetto alla <strong>fine del periodo già pagato</strong>: la licenza resta attiva fino a quella data e non vengono effettuati ulteriori addebiti. La disdetta non è un rimborso; se sei entro 30 giorni dall'acquisto o dall'ultimo rinnovo, puoi comunque chiedere il rimborso completo come previsto al punto 1.</p>
 
           <h2>6. Venditore e rivenditore</h2>
-          <p>I rimborsi riguardano acquisti di licenze VM ClearCheck di <span class="ph">[NOME LEGALE]</span> (<span class="ph">[INDIRIZZO]</span>, P.IVA <span class="ph">[PARTITA IVA]</span>), gestiti da Paddle.com in qualità di Merchant of Record. Restano in ogni caso salvi i diritti che la legge riconosce ai consumatori, incluso il diritto di recesso previsto dal Codice del consumo.</p>
+          <p>I rimborsi riguardano acquisti di licenze VM ClearCheck di VM-Technology (<span class="ph">[INDIRIZZO]</span>), gestiti da Paddle.com in qualità di Merchant of Record. Restano in ogni caso salvi i diritti che la legge riconosce ai consumatori, incluso il diritto di recesso previsto dal Codice del consumo.</p>
         </div>
       </div>
 
@@ -810,6 +911,7 @@
             <h4>Pagine</h4>
             <ul>
               <li><a href="#prezzi" data-goto="prezzi">Prezzi</a></li>
+              <li><a href="#strumenti" data-goto="strumenti">Altri strumenti</a></li>
               <li><a href="#scarica" data-goto="scarica">Scarica</a></li>
               <li><a href="#/supporto" data-nav="supporto">Supporto</a></li>
             </ul>
@@ -824,7 +926,7 @@
           </div>
         </div>
         <div class="footer-base">
-          <span>© 2026 <span class="ph">[NOME LEGALE]</span> · P.IVA <span class="ph">[PARTITA IVA]</span></span>
+          <span>© 2026 VM-Technology</span>
           <span>Vendite online gestite da Paddle.com, Merchant of Record.</span>
           <span><a href="https://github.com/Mivenner/vm-clearcheck">GitHub</a></span>
         </div>
@@ -862,6 +964,7 @@
           var h = window.location.hash || "#/";
           if (h === "#acquisto-casa" || h === "#acquisto-tecnico") return; // segnaposto Paddle
           if (h === "#prezzi") { showPage("home", "prezzi"); return; }
+          if (h === "#strumenti") { showPage("home", "strumenti"); return; }
           if (h === "#scarica") { showPage("home", "scarica"); return; }
           var m = h.match(/^#\/([a-z]+)?/);
           var name = m && m[1] ? m[1] : "home";
