@@ -203,6 +203,14 @@
       .tool-featured ul svg{width:17px;height:17px;color:var(--green);flex:none;margin-top:4px}
       .tool-note{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);padding:18px 20px;font-size:.93rem;color:var(--ink-2)}
       .tool-note strong{color:var(--ink)}
+      .tool-prices{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);padding:18px 20px;margin-bottom:14px}
+      .tool-prices h4{margin:0 0 6px;font-size:.95rem}
+      .tier{padding:10px 0;border-top:1px solid var(--line)}
+      .tier-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+      .tier-top .tname{font-weight:700}
+      .tier-top .tprice{font-weight:800;white-space:nowrap}
+      .tier-top .tprice small{font-size:.82rem;font-weight:600;color:var(--ink-2)}
+      .tier p{margin:2px 0 0;color:var(--ink-2);font-size:.9rem}
       .tool-actions{display:flex;flex-wrap:wrap;gap:12px}
       .tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
       @media (max-width:900px){.tools-grid{grid-template-columns:repeat(2,1fr)}}
@@ -214,7 +222,8 @@
 
       /* ---------- Pricing ---------- */
       .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-      @media (max-width:900px){.prices{grid-template-columns:1fr;max-width:520px}}
+      .prices.two{grid-template-columns:repeat(2,1fr);max-width:820px}
+      @media (max-width:900px){.prices{grid-template-columns:1fr;max-width:520px}.prices.two{grid-template-columns:1fr;max-width:520px}}
       .price-card{
         background:var(--bg-card);border:1px solid var(--line);border-radius:18px;padding:28px;
         display:flex;flex-direction:column;position:relative;
@@ -504,6 +513,48 @@
               </div>
             </div>
             <p class="price-note"><strong>Aziende e professionisti:</strong> se fornisci una partita IVA valida in fase di acquisto, si applica il reverse charge e l'IVA non viene addebitata. La fattura viene emessa da Paddle, il nostro rivenditore ufficiale. Rimborso completo entro 30 giorni, senza condizioni: vedi la <a href="#/rimborsi" data-nav="rimborsi">politica di rimborso</a>.</p>
+            <p class="price-note">Stai cambiando PC? Con i <a href="#bundle" data-goto="bundle">bundle VM Technology</a> unisci VM ClearCheck e VM Migration Suite in un'unica licenza e risparmi rispetto all'acquisto separato.</p>
+          </div>
+        </section>
+
+        <section id="bundle">
+          <div class="wrap">
+            <div class="section-head">
+              <h2>Bundle: il nuovo PC, già in forma</h2>
+              <p>Chi cambia PC è proprio chi vuole il nuovo computer ottimizzato fin dal primo giorno. I bundle uniscono VM ClearCheck e VM Migration Suite in <strong>un'unica licenza</strong>: un solo file sblocca entrambi i prodotti, a meno della somma dei prezzi separati. Prezzi in euro, IVA inclusa.</p>
+            </div>
+            <div class="prices two">
+              <div class="price-card featured">
+                <span class="price-tag">Risparmi 9,90&nbsp;€</span>
+                <div class="plan">Bundle Casa</div>
+                <p class="who">VM ClearCheck Casa + VM Migration Suite Casa</p>
+                <div class="amount">59,90&nbsp;€</div>
+                <p class="vat">Una tantum · IVA inclusa · separatamente costerebbero 69,80&nbsp;€</p>
+                <ul>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><strong>VM ClearCheck Casa:</strong>&nbsp;ottimizzazioni avanzate, senza scadenza</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><strong>VM Migration Suite Casa:</strong>&nbsp;1 migrazione completa, con ri-import sullo stesso PC di destinazione inclusi per 30 giorni</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Un unico file di licenza sblocca entrambi i prodotti</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Aggiornamenti inclusi per entrambi i prodotti</li>
+                </ul>
+                <a class="btn btn-primary" href="#acquisto-bundle-casa">Acquista Bundle Casa</a>
+              </div>
+
+              <div class="price-card">
+                <span class="price-tag">Risparmi 29,00&nbsp;€/anno</span>
+                <div class="plan">Bundle Tecnico</div>
+                <p class="who">VM ClearCheck Tecnico + VM Migration Suite Tecnico</p>
+                <div class="amount">129,00&nbsp;€ <small>/ anno</small></div>
+                <p class="vat">Abbonamento annuale · IVA inclusa · separatamente costerebbero 158,00&nbsp;€/anno</p>
+                <ul>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><strong>VM ClearCheck Tecnico:</strong>&nbsp;strumenti professionali e rapporti per il cliente, anche sui PC dei clienti</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><strong>VM Migration Suite Tecnico:</strong>&nbsp;migrazioni illimitate, anche sui PC dei clienti</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Un unico file di licenza sblocca entrambi i prodotti</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A ogni rinnovo ricevi il nuovo file con la scadenza aggiornata</li>
+                </ul>
+                <a class="btn btn-primary" href="#acquisto-bundle-tecnico">Acquista Bundle Tecnico</a>
+              </div>
+            </div>
+            <p class="price-note">Il rimborso completo entro 30 giorni vale anche per i bundle: vedi la <a href="#/rimborsi" data-nav="rimborsi">politica di rimborso</a>. I livelli gratuiti di entrambi i prodotti restano disponibili senza acquisto.</p>
           </div>
         </section>
 
@@ -511,17 +562,19 @@
           <div class="wrap">
             <div class="section-head">
               <h2>Gli altri strumenti VM Technology</h2>
-              <p>ClearCheck è il prodotto principale. Accanto a lui c'è una famiglia di strumenti mirati, nati per lavori specifici: la Migration Suite in evidenza, e tutti gli altri <strong>gratuiti e open source</strong>, scaricabili da GitHub.</p>
+              <p>ClearCheck è il prodotto principale. Accanto a lui c'è una famiglia di strumenti mirati, nati per lavori specifici: la Migration Suite in evidenza, con un livello gratuito e due piani a pagamento, e tutti gli altri <strong>gratuiti e open source</strong>, scaricabili da GitHub.</p>
             </div>
 
             <div class="tool-featured">
               <div>
                 <span class="tool-badge">In evidenza · v3.1.1</span>
                 <h3 style="font-size:1.45rem;margin-bottom:8px">VM Migration Suite</h3>
-                <p>Passare a un PC nuovo senza ricominciare da zero: la suite raccoglie profili utente, documenti e impostazioni dal vecchio computer e li porta sul nuovo, con verifiche a ogni passaggio.</p>
+                <p>Passare a un PC nuovo senza ricominciare da zero: la suite raccoglie profili utente, documenti e impostazioni dal vecchio computer e li porta sul nuovo, con verifiche a ogni passaggio. Il livello <strong>Gratis</strong> copre inventario software, controllo delle versioni e rapporto di migrazione; i piani <strong>Casa</strong> e <strong>Tecnico</strong> sbloccano le migrazioni complete.</p>
                 <ul>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Backup ripristinabile creato prima di ogni importazione: se qualcosa non convince, si torna indietro</li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Trasferimento diretto tra i due PC in rete locale, oppure tramite disco esterno</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Inventario dei programmi installati sul vecchio PC (nome, versione, editore), con selezione di quali trasferire — <strong>in arrivo con la 3.2.0</strong></li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Controllo in importazione: per ogni programma verifica se manca, è già presente alla stessa versione o è presente con una versione diversa, e produce il rapporto finale — <strong>in arrivo con la 3.2.0</strong></li>
                   <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Versione unica e allineata tra codice e download: quello che scarichi è quello che leggi nel codice</li>
                 </ul>
                 <div class="tool-actions">
@@ -529,8 +582,30 @@
                   <a class="btn btn-ghost" href="https://github.com/Mivenner/vm-migration-suite">Il progetto su GitHub</a>
                 </div>
               </div>
-              <div class="tool-note">
-                <strong>Trasparenza sul trasferimento LAN.</strong> Il trasferimento diretto in rete locale non è cifrato: usalo su reti fidate, come quella di casa o dell'ufficio. Per reti non fidate, la suite supporta il passaggio tramite disco esterno.
+              <div>
+                <div class="tool-prices">
+                  <h4>Piani VM Migration Suite</h4>
+                  <div class="tier">
+                    <div class="tier-top"><span class="tname">Gratis</span><span class="tprice">0&nbsp;€</span></div>
+                    <p>Inventario dei programmi installati, controllo delle versioni in importazione e rapporto di migrazione.</p>
+                  </div>
+                  <div class="tier">
+                    <div class="tier-top"><span class="tname">Casa</span><span class="tprice">39,90&nbsp;€</span></div>
+                    <p>Una tantum, IVA inclusa: 1 migrazione completa, con ri-import sullo stesso PC di destinazione inclusi per 30 giorni dal primo import.</p>
+                  </div>
+                  <div class="tier">
+                    <div class="tier-top"><span class="tname">Tecnico</span><span class="tprice">99,00&nbsp;€ <small>/ anno</small></span></div>
+                    <p>Abbonamento annuale, IVA inclusa: migrazioni illimitate, anche sui PC dei clienti.</p>
+                  </div>
+                  <div class="tool-actions" style="margin-top:14px">
+                    <a class="btn btn-primary" href="#acquisto-migration-casa">Acquista Casa</a>
+                    <a class="btn btn-ghost" href="#acquisto-migration-tecnico">Acquista Tecnico</a>
+                  </div>
+                  <p style="margin:12px 0 0;color:var(--ink-2);font-size:.9rem">La Migration Suite è anche nei <a href="#bundle" data-goto="bundle">bundle con VM ClearCheck</a>: un'unica licenza per entrambi i prodotti.</p>
+                </div>
+                <div class="tool-note">
+                  <strong>Trasparenza sul trasferimento LAN.</strong> Nella versione attuale (3.1.1) il trasferimento diretto in rete locale non è cifrato: usalo su reti fidate, come quella di casa o dell'ufficio. La cifratura del canale, con chiave derivata dal codice di accoppiamento, è in arrivo con la versione 3.2.0; nel frattempo, per reti non fidate, la suite supporta il passaggio tramite disco esterno.
+                </div>
               </div>
             </div>
 
@@ -578,7 +653,7 @@
                 <a href="https://github.com/Mivenner/vm-proxmox-toolkit">Vai al progetto su GitHub →</a>
               </div>
             </div>
-            <p class="price-note">Tutti gli strumenti qui sopra sono <strong>gratuiti</strong>: li scarichi da GitHub senza account e senza licenza a pagamento. Il codice è pubblicato nei rispettivi repository, così puoi verificare cosa fa ciascuno prima di usarlo.</p>
+            <p class="price-note">Tutti gli altri strumenti qui sopra sono <strong>gratuiti</strong>: li scarichi da GitHub senza account e senza licenza a pagamento. Il codice è pubblicato nei rispettivi repository, così puoi verificare cosa fa ciascuno prima di usarlo. La Migration Suite ha invece un livello gratuito e due piani a pagamento, descritti nella sua scheda qui sopra.</p>
           </div>
         </section>
 
@@ -597,12 +672,12 @@
               <div class="step">
                 <div class="num">2</div>
                 <h3>Ricevi il file via email</h3>
-                <p>Ti arriva il file della licenza: <strong>casa.lic</strong> per il livello Casa, <strong>tecnico.lic</strong> per il livello Tecnico.</p>
+                <p>Ti arriva il file della licenza: <strong>casa.lic</strong> per il livello Casa, <strong>tecnico.lic</strong> per il livello Tecnico. Per la VM Migration Suite ricevi il file della sua licenza; per i <strong>bundle</strong> ricevi <strong>un unico file</strong> che sblocca entrambi i prodotti.</p>
               </div>
               <div class="step">
                 <div class="num">3</div>
                 <h3>Lo importi nell'app</h3>
-                <p>Apri VM ClearCheck, vai alla sezione <strong>Sblocca</strong> e importi il file. Da quel momento le funzioni del tuo livello sono attive, anche offline.</p>
+                <p>Apri l'app — VM ClearCheck o VM Migration Suite — vai alla sezione <strong>Sblocca</strong> e importi il file. Da quel momento le funzioni del tuo livello sono attive, anche offline. Con il file del bundle, lo stesso file va importato in ciascuna delle due app e le sblocca entrambe.</p>
               </div>
             </div>
             <p class="price-note">Per il livello <strong>Tecnico</strong>, a ogni rinnovo dell'abbonamento ricevi via email un nuovo file con la scadenza aggiornata. Se cambi PC, ti basta reimportare lo stesso file: la licenza non è legata a un account.</p>
@@ -682,12 +757,24 @@
           <h2>1. Il prodotto</h2>
           <p>VM ClearCheck è un'applicazione per Windows che misura lo stato del PC (avvio, memoria, disco, programmi ad avvio automatico e connessione), propone interventi di ottimizzazione spiegati uno per uno, li applica solo dopo la conferma esplicita dell'utente, salva lo stato precedente per consentire il ripristino e produce rapporti prima/dopo in formato HTML e JSON.</p>
           <p>Il codice sorgente di VM ClearCheck è pubblicato con licenza open source MIT all'indirizzo <a href="https://github.com/Mivenner/vm-clearcheck">github.com/Mivenner/vm-clearcheck</a>. Le presenti condizioni regolano l'acquisto e l'uso delle licenze a pagamento della build ufficiale, che sbloccano le funzioni aggiuntive descritte al punto 2.</p>
+          <p>VM Migration Suite è un'applicazione per Windows che trasferisce profili utente, documenti e impostazioni da un PC a un altro, con inventario dei programmi installati e controllo delle versioni in fase di importazione. Le presenti condizioni regolano anche l'acquisto delle licenze di VM Migration Suite e dei bundle che combinano VM ClearCheck e VM Migration Suite in un'unica licenza.</p>
 
           <h2>2. Livelli e limiti d'uso</h2>
           <ul>
             <li><strong>Gratis (0&nbsp;€):</strong> misura completa del PC, punteggio di salute, rapporto, interventi di base guidati e prove di connessione. Non richiede acquisto né account.</li>
             <li><strong>Casa (29,90&nbsp;€ una tantum, IVA inclusa):</strong> sblocca le ottimizzazioni avanzate (prestazioni, avvio, riparazioni, SSD), la gestione dei programmi e la pulizia guidata. È riservato all'<strong>uso personale e domestico</strong> sui computer dell'acquirente. Non scade e include gli aggiornamenti.</li>
             <li><strong>Tecnico (59,00&nbsp;€ all'anno, IVA inclusa):</strong> include tutto il livello Casa, gli strumenti professionali (rete avanzata, registro, consigli tecnici) e i rapporti completi per il cliente. Consente l'uso professionale, <strong>anche sui PC dei clienti</strong> dell'acquirente, per tutta la durata dell'abbonamento.</li>
+          </ul>
+          <p><strong>VM Migration Suite</strong> è disponibile in questi livelli:</p>
+          <ul>
+            <li><strong>Migration Gratis (0&nbsp;€):</strong> inventario dei programmi installati sul PC di origine, controllo delle versioni in fase di importazione e rapporto di migrazione. Non richiede acquisto né account.</li>
+            <li><strong>Migration Casa (39,90&nbsp;€ una tantum, IVA inclusa):</strong> una migrazione completa verso un PC di destinazione. I ri-import sullo stesso PC di destinazione sono inclusi entro <strong>30 giorni</strong> dal primo import; il consumo della migrazione è registrato localmente sul PC, senza server di attivazione. È riservato all'<strong>uso personale e domestico</strong>.</li>
+            <li><strong>Migration Tecnico (99,00&nbsp;€ all'anno, IVA inclusa):</strong> migrazioni illimitate per tutta la durata dell'abbonamento. Consente l'uso professionale, <strong>anche sui PC dei clienti</strong> dell'acquirente.</li>
+          </ul>
+          <p><strong>Bundle</strong> — un unico file di licenza sblocca entrambi i prodotti:</p>
+          <ul>
+            <li><strong>Bundle Casa (59,90&nbsp;€ una tantum, IVA inclusa):</strong> combina i livelli Casa di VM ClearCheck e di VM Migration Suite, alle condizioni dei rispettivi livelli.</li>
+            <li><strong>Bundle Tecnico (129,00&nbsp;€ all'anno, IVA inclusa):</strong> combina i livelli Tecnico di VM ClearCheck e di VM Migration Suite, alle condizioni dei rispettivi livelli, per tutta la durata dell'abbonamento.</li>
           </ul>
           <p>Per le aziende e i professionisti che forniscono una partita IVA valida in fase di acquisto si applica il reverse charge, secondo le regole fiscali vigenti.</p>
 
@@ -699,21 +786,22 @@
 
           <h2>4. Consegna della licenza</h2>
           <p>La consegna è interamente digitale. Dopo la conferma del pagamento, ricevi via email, all'indirizzo indicato in fase di acquisto, il file di licenza (<strong>casa.lic</strong> oppure <strong>tecnico.lic</strong>) da importare nell'app tramite la sezione Sblocca. La licenza funziona offline e non richiede un account. Per il livello Tecnico, a ogni rinnovo ricevi un nuovo file con la scadenza aggiornata. Se non ricevi l'email, controlla la cartella spam e contattaci: il reinvio è gratuito.</p>
+          <p>Per VM Migration Suite e per i bundle vale lo stesso meccanismo: il file di licenza del bundle è unico e sblocca entrambi i prodotti, importandolo in ciascuna app.</p>
 
           <h2>5. Requisiti di sistema</h2>
-          <p>VM ClearCheck richiede Windows 10 versione 1809 o successiva, oppure Windows 11, su sistemi a 64 bit. Alcune funzioni possono richiedere i privilegi di amministratore sul PC in uso.</p>
+          <p>VM ClearCheck richiede Windows 10 versione 1809 o successiva, oppure Windows 11, su sistemi a 64 bit. Alcune funzioni possono richiedere i privilegi di amministratore sul PC in uso. VM Migration Suite richiede Windows 10 oppure Windows 11, su sistemi a 64 bit, su entrambi i PC coinvolti nel trasferimento.</p>
 
           <h2>6. Aggiornamenti</h2>
           <p>Gli aggiornamenti dell'app sono inclusi senza costi aggiuntivi: per il livello Casa senza limiti di tempo, per il livello Tecnico per tutta la durata dell'abbonamento attivo. Gli aggiornamenti vengono distribuiti tramite la pagina ufficiale delle release su GitHub.</p>
 
           <h2>7. Abbonamento Tecnico: rinnovo e disdetta</h2>
-          <p>Il livello Tecnico è un abbonamento annuale che si rinnova automaticamente alla scadenza, al prezzo indicato nella pagina Prezzi, salvo disdetta. Puoi disdire in qualsiasi momento, tramite i riferimenti presenti nelle email di Paddle oppure contattando il supporto: la disdetta ha effetto alla fine del periodo già pagato e la licenza resta attiva fino a quella data. Non sono previsti rimborsi parziali per il periodo residuo, ferma restando la politica di rimborso di cui al punto 8.</p>
+          <p>Il livello Tecnico è un abbonamento annuale che si rinnova automaticamente alla scadenza, al prezzo indicato nella pagina Prezzi, salvo disdetta. Puoi disdire in qualsiasi momento, tramite i riferimenti presenti nelle email di Paddle oppure contattando il supporto: la disdetta ha effetto alla fine del periodo già pagato e la licenza resta attiva fino a quella data. Non sono previsti rimborsi parziali per il periodo residuo, ferma restando la politica di rimborso di cui al punto 8. Le stesse regole di rinnovo e disdetta si applicano agli abbonamenti Migration Tecnico e Bundle Tecnico.</p>
 
           <h2>8. Diritto di recesso e rimborsi</h2>
           <p>Puoi recedere dall'acquisto ed essere rimborsato integralmente entro <strong>30 giorni</strong> dall'acquisto — o dal rinnovo, per il livello Tecnico — senza dover fornire alcuna motivazione. Le modalità, i tempi e gli effetti del rimborso sono descritti nella <a href="#/rimborsi" data-nav="rimborsi">Politica di rimborso</a>, che forma parte integrante di questi Termini. Restano salvi i diritti previsti dalla legge a tutela dei consumatori, che questi Termini non limitano in alcun modo.</p>
 
           <h2>9. Divieto di rivendita</h2>
-          <p>Le licenze Casa e Tecnico sono personali e non trasferibili a titolo commerciale. È vietato rivendere, noleggiare, sublicenziare o distribuire a terzi i file di licenza. Il livello Tecnico consente l'uso dell'app sui PC dei clienti nell'ambito della propria attività professionale, ma non la cessione del file di licenza al cliente. Al rimborso, la licenza viene disattivata.</p>
+          <p>Le licenze Casa, Tecnico, Migration e dei bundle sono personali e non trasferibili a titolo commerciale. È vietato rivendere, noleggiare, sublicenziare o distribuire a terzi i file di licenza. I livelli Tecnico consentono l'uso delle app sui PC dei clienti nell'ambito della propria attività professionale, ma non la cessione del file di licenza al cliente. Al rimborso, la licenza viene disattivata.</p>
 
           <h2>10. Uso corretto e responsabilità dell'utente</h2>
           <p>VM ClearCheck propone ogni intervento prima di applicarlo e salva lo stato precedente per il ripristino. Spetta all'utente leggere le spiegazioni, decidere quali interventi confermare e mantenere copie di sicurezza dei propri dati importanti, come buona pratica generale nell'uso di qualsiasi strumento di manutenzione del sistema.</p>
@@ -788,7 +876,7 @@
           </div>
 
           <h2>1. Finestra di rimborso</h2>
-          <p>Puoi chiedere il rimborso integrale di qualsiasi acquisto entro <strong>30 giorni</strong> dalla data dell'acquisto. Per l'abbonamento <strong>Tecnico</strong>, la stessa finestra di 30 giorni si applica anche a <strong>ogni rinnovo</strong>: puoi chiedere il rimborso completo del rinnovo entro 30 giorni dalla sua data.</p>
+          <p>Puoi chiedere il rimborso integrale di qualsiasi acquisto — licenze VM ClearCheck, VM Migration Suite e bundle — entro <strong>30 giorni</strong> dalla data dell'acquisto. Per gli abbonamenti <strong>Tecnico</strong>, <strong>Migration Tecnico</strong> e <strong>Bundle Tecnico</strong>, la stessa finestra di 30 giorni si applica anche a <strong>ogni rinnovo</strong>: puoi chiedere il rimborso completo del rinnovo entro 30 giorni dalla sua data.</p>
 
           <h2>2. Come chiedere il rimborso</h2>
           <p>Scegli il canale che preferisci:</p>
@@ -804,11 +892,11 @@
           <h2>4. Effetti del rimborso</h2>
           <p>Con il rimborso, la licenza acquistata viene <strong>disattivata</strong> e il relativo file di licenza cessa di essere valido. L'app continua a funzionare nel livello Gratis. Per il livello Tecnico, il rimborso di un rinnovo disattiva la licenza alla data del rimborso e interrompe i rinnovi successivi.</p>
 
-          <h2>5. Disdetta dell'abbonamento Tecnico</h2>
-          <p>Puoi disdire l'abbonamento Tecnico <strong>in qualsiasi momento</strong>, tramite i riferimenti nelle email di Paddle oppure scrivendo a <span class="ph">[EMAIL SUPPORTO]</span>. La disdetta ha effetto alla <strong>fine del periodo già pagato</strong>: la licenza resta attiva fino a quella data e non vengono effettuati ulteriori addebiti. La disdetta non è un rimborso; se sei entro 30 giorni dall'acquisto o dall'ultimo rinnovo, puoi comunque chiedere il rimborso completo come previsto al punto 1.</p>
+          <h2>5. Disdetta degli abbonamenti</h2>
+          <p>Puoi disdire l'abbonamento Tecnico, Migration Tecnico o Bundle Tecnico <strong>in qualsiasi momento</strong>, tramite i riferimenti nelle email di Paddle oppure scrivendo a <span class="ph">[EMAIL SUPPORTO]</span>. La disdetta ha effetto alla <strong>fine del periodo già pagato</strong>: la licenza resta attiva fino a quella data e non vengono effettuati ulteriori addebiti. La disdetta non è un rimborso; se sei entro 30 giorni dall'acquisto o dall'ultimo rinnovo, puoi comunque chiedere il rimborso completo come previsto al punto 1.</p>
 
           <h2>6. Venditore e rivenditore</h2>
-          <p>I rimborsi riguardano acquisti di licenze VM ClearCheck di VM-Technology (<span class="ph">[INDIRIZZO]</span>), gestiti da Paddle.com in qualità di Merchant of Record. Restano in ogni caso salvi i diritti che la legge riconosce ai consumatori, incluso il diritto di recesso previsto dal Codice del consumo.</p>
+          <p>I rimborsi riguardano acquisti di licenze VM ClearCheck, VM Migration Suite e dei bundle di VM-Technology (<span class="ph">[INDIRIZZO]</span>), gestiti da Paddle.com in qualità di Merchant of Record. Restano in ogni caso salvi i diritti che la legge riconosce ai consumatori, incluso il diritto di recesso previsto dal Codice del consumo.</p>
         </div>
       </div>
 
@@ -962,8 +1050,9 @@
 
         function route() {
           var h = window.location.hash || "#/";
-          if (h === "#acquisto-casa" || h === "#acquisto-tecnico") return; // segnaposto Paddle
+          if (h.indexOf("#acquisto") === 0) return; // segnaposto Paddle
           if (h === "#prezzi") { showPage("home", "prezzi"); return; }
+          if (h === "#bundle") { showPage("home", "bundle"); return; }
           if (h === "#strumenti") { showPage("home", "strumenti"); return; }
           if (h === "#scarica") { showPage("home", "scarica"); return; }
           var m = h.match(/^#\/([a-z]+)?/);
