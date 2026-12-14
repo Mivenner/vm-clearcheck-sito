@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mivenner.github.io/vm-clearcheck-sito/sitemap.xml
